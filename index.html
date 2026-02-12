@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Emoji Battle 🥊</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <h1>Emoji Battle 🥊</h1>
+
+    <!-- 1. Scoreboard -->
+    <div class="scoreboard">
+        <div class="score-box">
+            <h2>Player</h2>
+            <p id="player-score">0</p>
+        </div>
+        <div class="score-box">
+            <h2>Computer</h2>
+            <p id="computer-score">0</p>
+        </div>
+    </div>
+
+    <!-- 2. Battle Area (Where the hands appear) -->
+    <div class="battle-arena">
+        <div id="player-hand" class="hand">❔</div>
+        <div class="vs">VS</div>
+        <div id="computer-hand" class="hand">❔</div>
+    </div>
+
+    <!-- 3. Result Message -->
+    <h2 id="result-message">Choose your weapon!</h2>
+
+    <!-- 4. Play Buttons -->
+    <div class="controls">
+        <button id="rock" class="btn">🪨</button>
+        <button id="paper" class="btn">📄</button>
+        <button id="scissors" class="btn">✂️</button>
+    </div>
+
+    <!-- 5. Reset Button -->
+    <div class="reset-section">
+        <button id="reset-btn">🔄 Reset Game</button>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>

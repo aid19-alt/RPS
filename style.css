@@ -1,0 +1,125 @@
+body {
+    background-color: #222;
+    color: white;
+    font-family: sans-serif;
+    text-align: center;
+    margin: 0;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    min-height: 100vh;
+}
+
+h1 {
+    font-size: 3rem;
+    margin-bottom: 20px;
+}
+
+/* Scoreboard */
+.scoreboard {
+    display: flex;
+    gap: 50px;
+    margin-bottom: 30px;
+}
+
+.score-box {
+    text-align: center;
+}
+
+.score-box h2 {
+    margin: 0;
+    font-size: 1.2rem;
+    color: #aaa;
+}
+
+.score-box p {
+    font-size: 3rem;
+    margin: 0;
+    font-weight: bold;
+}
+
+/* Battle Arena (Where hands appear) */
+.battle-arena {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+    margin: 30px 0;
+    font-size: 4rem;
+    /* Big Emojis */
+}
+
+.hand {
+    background: #333;
+    width: 120px;
+    height: 120px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border: 4px solid #444;
+}
+
+.vs {
+    font-size: 1.5rem;
+    font-weight: bold;
+    color: #888;
+}
+
+/* Result Message */
+#result-message {
+    font-size: 1.5rem;
+    min-height: 1.5em;
+    /* Prevent jumping */
+    margin: 20px 0;
+}
+
+/* Buttons */
+.controls {
+    display: flex;
+    gap: 20px;
+}
+
+.btn {
+    font-size: 2.5rem;
+    width: 80px;
+    height: 80px;
+    border-radius: 50%;
+    border: none;
+    background: #444;
+    cursor: pointer;
+    transition: transform 0.2s, background 0.2s;
+}
+
+.btn:hover {
+    transform: scale(1.1);
+    /* Grow slightly on hover */
+    background: #555;
+}
+
+.btn:active {
+    transform: scale(0.95);
+    /* Shrink on click */
+}
+
+/* Reset Button */
+.reset-section {
+    margin-top: 40px;
+}
+
+#reset-btn {
+    background: transparent;
+    border: 2px solid #666;
+    color: #ccc;
+    padding: 10px 20px;
+    font-size: 1rem;
+    cursor: pointer;
+    border-radius: 8px;
+    transition: all 0.2s;
+}
+
+#reset-btn:hover {
+    background: #333;
+    color: white;
+    border-color: white;
+}
